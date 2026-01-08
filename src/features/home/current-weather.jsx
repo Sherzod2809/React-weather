@@ -105,7 +105,7 @@ export const CurrentWeather = () => {
           </div>
         )}
 
-        <div className="m-4 flex flex-col sm:flex-row items-center text-white">
+        <div className="m-4 flex flex-row items-center text-white">
           <div className="w-full sm:w-1/2">
             <p>Temperature: </p>
             <p>Max Temperature: </p>
