@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-import styles from "./weatherCard.module.css";
+import styles from "./WeatherCard.module.css";
 import { WEATHER_ICONS } from "../utils/constants";
 import { formatDateForRoute } from "../utils/dateFormatter";
 

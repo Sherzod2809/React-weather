@@ -1,4 +1,3 @@
-import React from "react";
 import styles from "./HourlyWeather.module.css";
 
 import { WEATHER_ICONS } from "../utils/constants";
