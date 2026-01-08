@@ -1,0 +1,38 @@
+.container {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  /* box-shadow: 0px 10px 10px gray; */
+  border: 1px solid rgb(166, 183, 200);
+  border-radius: 12px;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.time {
+  font-weight: 600;
+  color: blue;
+}
+
+.temperature {
+  font-size: 24px;
+  font-weight: 600;
+  color: blue;
+}
+
+.details {
+  display: flex;
+  gap: 16px;
+  margin-left: auto;
+}
+
+.humidity,
+.wind {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.icon {
+  font-size: 32px;
+}
