@@ -1,3 +1,7 @@
+.hourly {
+  background: rgb(173, 168, 168);
+}
+
 .container {
   display: flex;
   align-items: center;
@@ -7,23 +11,30 @@
   border-radius: 12px;
   margin-bottom: 16px;
   gap: 12px;
+  background: #b4e66a;
+  max-width: 500px;
+  margin: auto;
+  margin-top: 30px;
 }
 
 .time {
   font-weight: 600;
   color: blue;
+  background: #b4e66a;
 }
 
 .temperature {
   font-size: 24px;
   font-weight: 600;
   color: blue;
+  background: #b4e66a;
 }
 
 .details {
   display: flex;
   gap: 16px;
   margin-left: auto;
+  background: #b4e66a;
 }
 
 .humidity,
@@ -31,8 +42,10 @@
   display: flex;
   align-items: center;
   gap: 4px;
+  background: #b4e66a;
 }
 
 .icon {
   font-size: 32px;
+  background: #b4e66a;
 }

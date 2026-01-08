@@ -46,7 +46,7 @@ export const CurrentWeather = () => {
   return (
     <div className=" w-full h-screen flex max-2xl lg:flex lg:justify-center lg:items-between lg:fixed lg:justify-items-center">
       <div
-        className="w-full h-full relative flex  justify-end  lg:w-2/2 lg:w-full lg:static"
+        className="w-full h-full relative flex  justify-end  lg:w-2/2 lg:w-full lg:"
         style={backgroundStyle}
       >
         {currentWeatherLoading ? (
@@ -69,7 +69,7 @@ export const CurrentWeather = () => {
           </div>
         )}
       </div>
-      <div className="w-1/3 h-full bg-[rgba(0,0,0,0.3)] absolute right-0 top-0 p-4 overflow-y-auto lg:w-2/2 lg:fexed lg:right-0 lg:top-0">
+      <div className="w-1/3 h-full bg-[rgba(0,0,0,0.3)] absolute right-0 top-0 p-4 overflow-y-auto lg:w-2/2 lg:fexed ">
         <div className="flex items-center justify-between w-full p-4 gap-4">
           <input
             type="text"
