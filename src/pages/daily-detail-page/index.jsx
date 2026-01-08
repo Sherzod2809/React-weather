@@ -19,7 +19,7 @@ export const DailyDetailPage = () => {
   const hourlyData = getHourlyDataForDate(weather.list, date);
 
   return (
-    <div>
+    <div className="bg-black w-full h-screen">
       {hourlyData?.map((item) => (
         <HourlyWeather key={item.dt} data={item} />
       ))}

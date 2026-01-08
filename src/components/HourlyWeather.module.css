@@ -1,7 +1,3 @@
-.hourly {
-  background: rgb(173, 168, 168);
-}
-
 .container {
   display: flex;
   align-items: center;
@@ -14,7 +10,6 @@
   background: #b4e66a;
   max-width: 500px;
   margin: auto;
-  margin-top: 30px;
 }
 
 .time {
